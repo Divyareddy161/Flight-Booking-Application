@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking - Flight App</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    #cardDetails, #upiDetails {
+      display: none;
+      margin-top: 10px;
+    }
+    #cardDetails input, #upiDetails input {
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Flight Booking App</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="confirmation.html">Confirmation</a></li>
+        <li><a href="mybookings.html">My Bookings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Book Your Flight</h2>
+    <form id="bookingForm">
+      <label for="name">Full Name: <span style="color:red">*</span></label>
+      <input type="text" id="name" required placeholder="Enter your name">
+
+      <label for="phone">Phone Number: <span style="color:red">*</span></label>
+      <input type="text" id="phone" required placeholder="Enter your phone number">
+
+      <label for="tripTypeBooking">Trip Type:</label>
+      <select id="tripTypeBooking">
+        <option value="one-way">One Way</option>
+        <option value="two-way">Two Way</option>
+      </select>
+
+      <label for="returnDateBooking">Return Date:</label>
+      <input type="date" id="returnDateBooking">
+
+      <label for="payment">Payment Method: <span style="color:red">*</span></label>
+      <select id="payment" required>
+        <option value="" disabled selected>--Select Payment--</option>
+        <option value="card">Credit/Debit Card</option>
+        <option value="upi">UPI</option>
+        <option value="cash">Cash</option>
+      </select>
+
+      <div id="cardDetails">
+        <label for="cardNumber">Card Number: <span style="color:red">*</span></label>
+        <input type="text" id="cardNumber" placeholder="Enter card number">
+        <label for="expiry">Expiry Date: <span style="color:red">*</span></label>
+        <input type="month" id="expiry">
+        <label for="cvv">CVV(Card Verification Value): <span style="color:red">*</span></label>
+        <input type="password" id="cvv" placeholder="Enter CVV">
+      </div>
+
+      <div id="upiDetails">
+        <label for="upiId">UPI ID: <span style="color:red">*</span></label>
+        <input type="text" id="upiId" placeholder="Enter your UPI ID">
+      </div>
+
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

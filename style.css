@@ -1,0 +1,258 @@
+/*  OVERALL Styling  */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f0fdfb;
+  color: #004d40;
+  margin: 0;
+  padding: 0;
+}
+header nav {
+  background: #004d40;
+  color: white;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav h1 {
+  margin: 0;
+  font-size: 24px;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+  height: 95vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+  padding: 0 20px;
+}
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+.hero form {
+  background: rgba(255,255,255,0.9);
+  color: #004d40;
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+}
+/* Main Box */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+h2 {
+  text-align: center;
+  color: #00796b;
+  margin-bottom: 25px;
+}
+form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+input, select, button {
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+button {
+  background: #00796b;
+  color: white;
+  border: none;
+  margin-top: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+button:hover {
+  background: #004d40;
+}
+/* Flights Grid */
+#flightsList, #bookingsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 10px;
+}
+/* Flight Card */
+.flight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.flight-card h3 {
+  margin: 0 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.flight-card button {
+  width: auto;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #00796b;
+  color: white;
+  transition: 0.3s;
+}
+
+.flight-card button:hover {
+  background: #004d40;
+}
+
+/* Clear Bookings */
+#clearBookings {
+  display: block;
+  margin: 0 auto 20px;
+  background: #c62828;
+  width: 200px;
+  text-align: center;
+  padding: 10px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#clearBookings:hover {
+  background: #8e0000;
+}
+/* Back to All Flights Button */
+#backToAllFlightsBtn {
+  display: none;       
+  width: auto;         /* auto width based on content */
+  padding: 10px 20px;  
+  margin: 20px auto 0; /* center horizontally with margin */
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+}
+
+#backToAllFlightsBtn:hover {
+  background: #004d40;
+}
+/* Responsive */
+@media (max-width: 600px) {
+  header nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero form {
+    width: 90%;
+  }
+}
+.backBtn {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  background: #00796b;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  width: auto; /* Makes button width fit content */
+}
+.backBtn:hover {
+  background: #004d40;
+}
+.backBtnContainer {
+  text-align: center;
+  margin: 20px 0;
+}
+/*  Flight Cards styling  */
+.flight-card p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+/* Book & Back Button */
+.bookBtn, .backBtn {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #00796b;
+  color: white;
+  transition: 0.3s;
+}
+
+.bookBtn:hover, .backBtn:hover {
+  background: #004d40;
+}
+/* ===== Flights Grid ===== */
+.flightsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+/*  Responsive */
+@media (max-width: 600px) {
+  .flightsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Flight headings */
+#flightsList h2 {
+  text-align: center;
+  color: #00796b;
+  font-size: 1.8rem;
+  margin: 25px 0 10px;
+}
+/* Flight cards */
+.flight-card {
+  border: 1px solid #00796b;
+  border-radius: 10px;
+  padding: 15px;
+  background: #e0f2f1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
